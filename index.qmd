@@ -2,7 +2,7 @@
 title: "kdkbear.github.io"
 ---
 
-This is a Quarto website.
+This is a Quarto website for assignmentB4.
 
 To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
 
