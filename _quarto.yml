@@ -9,12 +9,12 @@ website:
       - href: index.qmd
         text: Home
       - about.qmd
-
+      - Academic_History.qmd
 format:
   html:
     theme:
-      - cosmo
-      - brand
+      light: lumen
+      dark: darkly
     css: styles.css
     toc: true
 
