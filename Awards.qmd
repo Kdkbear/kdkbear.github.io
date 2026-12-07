@@ -1,0 +1,12 @@
+---
+title: "Awards"
+format: html
+---
+
+| Award Title | Amount (CAD) | Year(s) |
+|-----------------------------------------|----------------|----------------|
+| Outstanding International Student Award | \$20,000 | 2022 |
+| International Major Entrance Scholarship | \$80,000 | 2022-2025 |
+| Faculty of Forestry International Student Scholarship | \$7,500 | 2025 |
+| Canfor Award in Forest Bioeconomy Sciences and Technology | \$1,000 | 2025 |
+| International Tuition Award | \$2,133.34 | 2026 |

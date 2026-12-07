@@ -1,0 +1,8 @@
+---
+title: "Courses"
+listing:
+  contents: Courses-Listed
+  type: table
+  fields: [title, Year Taken]
+  sort: "Year Taken"
+---

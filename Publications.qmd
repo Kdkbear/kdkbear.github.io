@@ -1,0 +1,6 @@
+---
+title: "Publications"
+format: html
+---
+
+van der Ven, H., & Bear, K. (2025). Sustainable Supply Chains in the Forest Bioeconomy: A Systematic Review. Sustainability, 17(21), 9738. <https://doi.org/10.3390/su17219738>

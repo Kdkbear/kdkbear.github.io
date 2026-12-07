@@ -4,17 +4,34 @@ project:
 
 website:
   title: "kdkbear.github.io"
+  favicon: images/salmon_favicon_2.jpg
   navbar:
     left:
       - href: index.qmd
-        text: Home
+        text: " "
+        icon: house-door-fill
       - about.qmd
-      - Academic_History.qmd
+      - sidebar:Academic_History.qmd
+    right:
+      - href: "kdkbear.github.io"
+        text: " "
+        icon: github
+  sidebar:
+    - id: Academic_History.qmd
+      title: "Academic History"
+      style: "docked"
+      background: info
+      collapse-level: 3
+      contents:
+        - Courses.qmd
+        - Awards.qmd
+        - Publications.qmd
+
 format:
   html:
     theme:
-      light: lumen
       dark: darkly
+      light: cerulean
     css: styles.css
     toc: true
 

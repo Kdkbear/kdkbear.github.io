@@ -1,0 +1,8 @@
+---
+title: "STAT_545 - Exploratory Data Analysis"
+Year Taken: "M.Sc. Year 1"
+---
+
+This course comes in parts one and two. Both components were taken.
+
+[Course Website](https://ubc-stat.github.io/stat545/)

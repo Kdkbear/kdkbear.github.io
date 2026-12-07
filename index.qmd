@@ -1,12 +1,8 @@
 ---
-title: "kdkbear.github.io"
+title: "Kodiak Bear"
 about:
   template: trestles
   image: images/large_brown_bear.jpg
-  links:
-    - icon: github
-      text: Github
-      href: https://github.com/kdkbear
 ---
 
 ## Education
@@ -16,3 +12,7 @@ about:
 M.Sc Forest Sciences, UBC \| 2026 - Present
 
 B.Sc in Forest Bioeconomy Sciences and Technologies, UBC \| 2022-2026
+
+::: {.callout-note}
+Use the "Academic History" dropdown menu to select between Kodiak's past courses, awards, and publications
+:::

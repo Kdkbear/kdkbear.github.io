@@ -2,8 +2,4 @@
 title: "About"
 ---
 
-About this site
-
-```{r}
-1 + 1
-```
+Kodiak Bear is a Masters student in the Business, Sustainability, and Technology lab at the Faculty of Forestry and Environmental Stewardship - the University of British Columbia. His research focuses on knowledge mobilization between different peoples and stakeholders within the Pacific Salmon Fishery of Western Canada and the United States.
