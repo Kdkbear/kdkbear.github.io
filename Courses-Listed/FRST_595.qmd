@@ -1,6 +1,15 @@
 ---
 title: "FRST_595 - Transformative Environmental Research"
+Department: "Forestry"
 Year Taken: "M.Sc. Year 1"
 ---
 
-[Course Website](https://vancouver.calendar.ubc.ca/course-descriptions/courses/frstv-595-transformative-environmental-research)
+### Professor
+
+-   Name: Dr. Lorien Nesbitt
+
+-   Website: [Work](https://news.ubc.ca/expert/lorien-nesbitt/)
+
+### Course Information
+
+-   Website: [UBC Course Catalogue](https://vancouver.calendar.ubc.ca/course-descriptions/courses/frstv-595-transformative-environmental-research)

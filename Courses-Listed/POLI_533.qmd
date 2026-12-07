@@ -1,6 +1,15 @@
 ---
 title: "POLI_533 - Topics in Poblic Policy: Climate Policy"
+Department: "Political Science"
 Year Taken: "M.Sc. Year 1"
 ---
 
-[Course Website](https://sustain.ubc.ca/poli-533-climate-policy-all)
+### Professor
+
+-   Name: Dr. Kathryn Harrison
+
+-   Website: [Work](https://politics.ubc.ca/profile/kathryn-harrison/)
+
+### Course Information
+
+-   Website: [UBC Sustainability Course Catalogue](https://sustain.ubc.ca/poli-533-climate-policy-all)

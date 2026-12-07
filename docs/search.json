@@ -1,12 +1,46 @@
 [
   {
+    "objectID": "Publications.html",
+    "href": "Publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "van der Ven, H., & Bear, K. (2025). Sustainable Supply Chains in the Forest Bioeconomy: A Systematic Review. Sustainability, 17(21), 9738. https://doi.org/10.3390/su17219738",
+    "crumbs": [
+      "Publications"
+    ]
+  },
+  {
     "objectID": "Courses.html",
     "href": "Courses.html",
     "title": "Courses",
     "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nTitle\n\n\n\nYear Taken\n\n\n\n\n\n\n\n\nFRST_595 - Transformative Environmental Research\n\n\nM.Sc. Year 1\n\n\n\n\n\n\nPOLI_533\n\n\nM.Sc. Year 1\n\n\n\n\n\n\nSOCI_599 - Sociology of the Environment\n\n\nM.Sc. Year 1\n\n\n\n\n\n\nSTAT_545 - Exploratory Data Analysis\n\n\nM.Sc. Year 1\n\n\n\n\n\n\nNo matching items",
+    "text": "Order By\n      Default\n      \n        Title\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nTitle\n\n\n\nDepartment\n\n\n\nYear Taken\n\n\n\n\n\n\n\n\nFRST_595 - Transformative Environmental Research\n\n\nForestry\n\n\nM.Sc. Year 1\n\n\n\n\n\n\nPOLI_533 - Topics in Poblic Policy: Climate Policy\n\n\nPolitical Science\n\n\nM.Sc. Year 1\n\n\n\n\n\n\nSOCI_599 - Sociology of the Environment\n\n\nSociology\n\n\nM.Sc. Year 1\n\n\n\n\n\n\nSTAT_545 - Exploratory Data Analysis\n\n\nStatistics\n\n\nM.Sc. Year 1\n\n\n\n\n\n\nNo matching items",
     "crumbs": [
       "Courses"
+    ]
+  },
+  {
+    "objectID": "Courses-Listed/SOCI_599.html",
+    "href": "Courses-Listed/SOCI_599.html",
+    "title": "SOCI_599 - Sociology of the Environment",
+    "section": "",
+    "text": "Professor\n\nName: Dr. David Tindall\nWebsite: Work\n\n\n\nCourse Information\n\nNotes: This course is adapted for graduate students from Sociology 420, which is linked below.\nWebsite: UBC Course Catalogue"
+  },
+  {
+    "objectID": "Courses-Listed/FRST_595.html",
+    "href": "Courses-Listed/FRST_595.html",
+    "title": "FRST_595 - Transformative Environmental Research",
+    "section": "",
+    "text": "Professor\n\nName: Dr. Lorien Nesbitt\nWebsite: Work\n\n\n\nCourse Information\n\nWebsite: UBC Course Catalogue"
+  },
+  {
+    "objectID": "Awards.html",
+    "href": "Awards.html",
+    "title": "Awards",
+    "section": "",
+    "text": "Award Title\nAmount (CAD)\nYear(s)\n\n\n\n\nOutstanding International Student Award\n$20,000\n2022\n\n\nInternational Major Entrance Scholarship\n$80,000\n2022-2025\n\n\nFaculty of Forestry International Student Scholarship\n$7,500\n2025\n\n\nCanfor Award in Forest Bioeconomy Sciences and Technology\n$1,000\n2025\n\n\nInternational Tuition Award\n$2,133.34\n2026",
+    "crumbs": [
+      "Awards"
     ]
   },
   {
@@ -14,6 +48,34 @@
     "href": "Courses-Listed/POLI_533.html",
     "title": "POLI_533 - Topics in Poblic Policy: Climate Policy",
     "section": "",
-    "text": "Course Website"
+    "text": "Professor\n\nName: Dr. Kathryn Harrison\nWebsite: Work\n\n\n\nCourse Information\n\nWebsite: UBC Sustainability Course Catalogue"
+  },
+  {
+    "objectID": "Courses-Listed/STAT_545.html",
+    "href": "Courses-Listed/STAT_545.html",
+    "title": "STAT_545 - Exploratory Data Analysis",
+    "section": "",
+    "text": "Professor\n\nName: Dr. Grace Tompkins\nWebsite: Personal\n\n\n\nCourse Information\n\nNotes: This course comes in parts one and two. Both components were taken.\nWebsite: Course Website"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Kodiak Bear",
+    "section": "",
+    "text": "Kodiak Bear is a Masters student in the Business, Sustainability, and Technology lab at the Faculty of Forestry and Environmental Stewardship - the University of British Columbia. His research focuses on knowledge mobilization between different peoples and stakeholders within the Pacific Salmon Fishery of Western Canada and the United States."
+  },
+  {
+    "objectID": "index.html#about-kodiak-bear",
+    "href": "index.html#about-kodiak-bear",
+    "title": "Kodiak Bear",
+    "section": "",
+    "text": "Kodiak Bear is a Masters student in the Business, Sustainability, and Technology lab at the Faculty of Forestry and Environmental Stewardship - the University of British Columbia. His research focuses on knowledge mobilization between different peoples and stakeholders within the Pacific Salmon Fishery of Western Canada and the United States."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Kodiak Bear",
+    "section": "Education",
+    "text": "Education\nGraduate student in the Faculty of Forestry and Environmental Stewardship, at the University of British Columbia\nM.Sc Forest Sciences, UBC | 2026 - Present\nB.Sc in Forest Bioeconomy Sciences and Technologies, UBC | 2022-2026\n\n\n\n\n\n\nNote\n\n\n\nUse the “Academic History” dropdown menu to select between Kodiak’s past courses, awards, and publications"
   }
 ]

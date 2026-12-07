@@ -3,6 +3,6 @@ title: "Courses"
 listing:
   contents: Courses-Listed
   type: table
-  fields: [title, Year Taken]
+  fields: [title, Department, Year Taken]
   sort: "Year Taken"
 ---

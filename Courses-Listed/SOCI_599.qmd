@@ -1,8 +1,17 @@
 ---
 title: "SOCI_599 - Sociology of the Environment"
+Department: "Sociology"
 Year Taken: "M.Sc. Year 1"
 ---
 
-This course is adapted for graduate students from Sociology 420, which is linked below.
+### Professor
 
-[Course Website](https://vancouver.calendar.ubc.ca/course-descriptions/courses/sociv-420-sociology-environment)
+-   Name: Dr. David Tindall
+
+-   Website: [Work](https://sociology.ubc.ca/profile/david-tindall/)
+
+### Course Information
+
+-   Notes: This course is adapted for graduate students from Sociology 420, which is linked below.
+
+-   Website: [UBC Course Catalogue](https://vancouver.calendar.ubc.ca/course-descriptions/courses/sociv-420-sociology-environment)

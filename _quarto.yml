@@ -10,7 +10,6 @@ website:
       - href: index.qmd
         text: " "
         icon: house-door-fill
-      - about.qmd
       - sidebar:Academic_History.qmd
     right:
       - href: "kdkbear.github.io"

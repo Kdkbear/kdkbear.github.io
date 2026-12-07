@@ -1,8 +1,17 @@
 ---
 title: "STAT_545 - Exploratory Data Analysis"
+Department: "Statistics"
 Year Taken: "M.Sc. Year 1"
 ---
 
-This course comes in parts one and two. Both components were taken.
+### Professor
 
-[Course Website](https://ubc-stat.github.io/stat545/)
+-   Name: Dr. Grace Tompkins
+
+-   Website: [Personal](https://grcetmpk.github.io/)
+
+### Course Information
+
+-   Notes: This course comes in parts one and two. Both components were taken.
+
+-   Website: [Course Website](https://ubc-stat.github.io/stat545/)
