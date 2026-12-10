@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "kdkbear.github.io"
+  title: "Kodiak Bear"
   favicon: images/salmon_favicon_2.jpg
   navbar:
     left:
@@ -12,7 +12,7 @@ website:
         icon: house-door-fill
       - sidebar:Academic_History.qmd
     right:
-      - href: "kdkbear.github.io"
+      - href: "github.com/Kdkbear"
         text: " "
         icon: github
   sidebar:
